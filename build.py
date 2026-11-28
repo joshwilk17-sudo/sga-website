@@ -22,6 +22,9 @@ CFG = json.loads((ROOT / "config.json").read_text())
 # ---------------------------------------------------------------------------------------------
 PRODUCTS = [
     # originals
+    dict(name="Mother Goose Midi Generator", ver="V1", id="73L82", slug="mothergoosemidigenerator", price=10, kind="original", box="mother-goose", new=True,
+         sub="MIDI pattern & song generator",
+         blurb="Chords, bass, melody, arps and drums in any key and 200+ styles. Drag the MIDI into your DAW, or play it through your own synths."),
     dict(name="Daddy Would You Like Some Sausage?", ver="V1", id="wuaEy", slug="daddywouldyoulikesomesausage", price=0, kind="original", box="daddy-sausage", new=True,
          sub="Fat-fingered cluster piano",
          blurb="A piano for people with sausage fingers. Every key also hits its neighbours, like playing in oven mitts."),
@@ -90,8 +93,6 @@ PRODUCTS = [
          sub="Dynamic audio attenuator",
          blurb="Make your audio quieter with one beautiful knob. It's a volume knob."),
     # box art exists, not on Payhip yet
-    dict(name="Mother Goose Midi Generator", ver="V1", id=None, price=None, kind="soon", box="mother-goose",
-         sub="MIDI pattern & song generator", blurb=""),
     dict(name="GOOSE PAZ Analyzer", ver="V1", id=None, price=None, kind="soon", box="goose-paz-analyzer",
          sub="Psychoacoustic analyzer", blurb=""),
     dict(name="Honkesizer", ver="V1", id=None, price=None, kind="soon", box="honkesizer",
