@@ -203,16 +203,6 @@ def page_home(a):
 
 <section class="sga-section">
   <div class="sga-wrap">
-    <div class="sga-head sga-reveal">
-      <div><span class="sga-eyebrow">The flock</span><h2 class="sga-h2">Every plugin in <em>the nest</em></h2></div>
-      <a class="sga-btn sga-btn--ghost sga-btn--sm" href="{pg["shop"]}#all">Browse all →</a>
-    </div>
-    <div class="sga-wall sga-reveal">{wall}</div>
-  </div>
-</section>
-
-<section class="sga-section">
-  <div class="sga-wrap">
     <div class="sga-spot sga-reveal">
       <a class="sga-spot__art" href="{url(refb)}"><img src="{img("re-feedback", a)}" alt="Re-Feedback V1 box art" loading="lazy" width="720" height="720"></a>
       <div>
@@ -249,6 +239,16 @@ def page_home(a):
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="sga-section">
+  <div class="sga-wrap">
+    <div class="sga-head sga-reveal">
+      <div><span class="sga-eyebrow">The flock</span><h2 class="sga-h2">Every plugin in <em>the nest</em></h2></div>
+      <a class="sga-btn sga-btn--ghost sga-btn--sm" href="{pg["shop"]}#all">Browse all →</a>
+    </div>
+    <div class="sga-wall sga-reveal">{wall}</div>
   </div>
 </section>
 
