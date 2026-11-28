@@ -244,16 +244,6 @@ def page_home(a):
 
 <section class="sga-section">
   <div class="sga-wrap">
-    <div class="sga-head sga-reveal">
-      <div><span class="sga-eyebrow">The flock</span><h2 class="sga-h2">Every plugin in <em>the nest</em></h2></div>
-      <a class="sga-btn sga-btn--ghost sga-btn--sm" href="{pg["shop"]}#all">Browse all →</a>
-    </div>
-    <div class="sga-wall sga-reveal">{wall}</div>
-  </div>
-</section>
-
-<section class="sga-section">
-  <div class="sga-wrap">
     <div class="sga-head sga-reveal"><div><span class="sga-eyebrow">Pick your pond</span><h2 class="sga-h2">Two kinds <em>of geese</em></h2></div></div>
     <div class="sga-duo sga-reveal">
       <a class="sga-cat" href="{pg["shop"]}#originals">
@@ -271,6 +261,16 @@ def page_home(a):
         <span class="sga-btn sga-btn--ghost sga-btn--sm" style="align-self:flex-start">Grab them free</span>
       </a>
     </div>
+  </div>
+</section>
+
+<section class="sga-section">
+  <div class="sga-wrap">
+    <div class="sga-head sga-reveal">
+      <div><span class="sga-eyebrow">The flock</span><h2 class="sga-h2">Every plugin in <em>the nest</em></h2></div>
+      <a class="sga-btn sga-btn--ghost sga-btn--sm" href="{pg["shop"]}#all">Browse all →</a>
+    </div>
+    <div class="sga-wall sga-reveal">{wall}</div>
   </div>
 </section>
 
