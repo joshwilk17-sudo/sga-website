@@ -62,7 +62,7 @@ PRODUCTS = [
     dict(name="Goose RX Re-Hum", ver="V1", id="yG35Q", slug="gooserxrehum", price=0, kind="sister", box="goose-rx-re-hum", new=True,
          sub="Mains hum generator",
          blurb="Audio repair takes the hum out. This puts it back: 50/60 Hz, harmonics, buzz and a wobbly grid."),
-    dict(name="Goose RX Re-Click", ver="V1", id="fK3Zg", price=0, kind="sister", box="goose-rx-re-click", new=True,
+    dict(name="Goose RX Re-Click", ver="V1", id="fK3Zg", slug="gooserxreclick", price=0, kind="sister", box="goose-rx-re-click", new=True,
          sub="Click & crackle generator",
          blurb="Audio repair takes the clicks out. This puts them back: vinyl pops, digital ticks, mouth clicks, bad edits and a pecking goose."),
     dict(name="OneKnob Dryer", ver="V1", id="eAhoW", slug="oneknobdryer", price=0, kind="sister", box="oneknob-dryer", new=True,
