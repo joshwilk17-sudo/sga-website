@@ -99,6 +99,9 @@ PRODUCTS = [
          sub="Dynamic audio attenuator",
          blurb="Make your audio quieter with one beautiful knob. It's a volume knob."),
     # box art exists, not on Payhip yet
+    dict(name="Golden Goose Vocal", ver="V1", id=None, price=None, kind="soon", box="golden-goose-vocal",
+         sub="Vocal chain + auto-tune + voice changer",
+         blurb="Drop it on a rough vocal and it sounds like a record: auto-tune, harmonies, polish, reverb. Or turn into somebody else."),
     dict(name="GOOSE PAZ Analyzer", ver="V1", id=None, price=None, kind="soon", box="goose-paz-analyzer",
          sub="Psychoacoustic analyzer", blurb=""),
     dict(name="Honkesizer", ver="V1", id=None, price=None, kind="soon", box="honkesizer",
