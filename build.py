@@ -22,6 +22,9 @@ CFG = json.loads((ROOT / "config.json").read_text())
 # ---------------------------------------------------------------------------------------------
 PRODUCTS = [
     # originals
+    dict(name="Golden Goose Vocal", ver="V1", id="On2Xj", slug="goldengoosevocal", price=20, kind="original", box="golden-goose-vocal", new=True,
+         sub="Vocal chain + auto-tune + voice changer",
+         blurb="Drop it on a rough vocal and it sounds like a record: auto-tune, harmonies, polish, reverb. Or turn into somebody else."),
     dict(name="Mother Goose Midi Generator", ver="V1", id="73L82", slug="mothergoosemidigenerator", price=10, kind="original", box="mother-goose", new=True,
          sub="MIDI pattern & song generator",
          blurb="Chords, bass, melody, arps and drums in any key and 200+ styles. Drag the MIDI into your DAW, or play it through your own synths."),
@@ -99,9 +102,6 @@ PRODUCTS = [
          sub="Dynamic audio attenuator",
          blurb="Make your audio quieter with one beautiful knob. It's a volume knob."),
     # box art exists, not on Payhip yet
-    dict(name="Golden Goose Vocal", ver="V1", id=None, price=None, kind="soon", box="golden-goose-vocal",
-         sub="Vocal chain + auto-tune + voice changer",
-         blurb="Drop it on a rough vocal and it sounds like a record: auto-tune, harmonies, polish, reverb. Or turn into somebody else."),
     dict(name="GOOSE PAZ Analyzer", ver="V1", id=None, price=None, kind="soon", box="goose-paz-analyzer",
          sub="Psychoacoustic analyzer", blurb=""),
     dict(name="Honkesizer", ver="V1", id=None, price=None, kind="soon", box="honkesizer",
