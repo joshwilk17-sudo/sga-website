@@ -1,0 +1,16 @@
+{
+  "_readme": "Read by the paid plugins' update checker (DISTRIBUTION-PROCESS/update-checker/README.md). To announce an update: raise that plugin's 'latest', set 'notes', commit and push. Never move or rename this file.",
+  "plugins": {
+    "golden-goose-vocal":          { "latest": "1.0.0", "url": "https://sillygooseaudio.com/b/goldengoosevocal", "notes": "" },
+    "mother-goose-midi-generator": { "latest": "1.0.0", "url": "https://sillygooseaudio.com/b/mothergoosemidigenerator", "notes": "" },
+    "the-pond":                    { "latest": "1.0.0", "url": "https://sillygooseaudio.com/b/thepond", "notes": "" },
+    "goose-kicker":                { "latest": "1.0.0", "url": "https://sillygooseaudio.com/b/goosekicker", "notes": "" },
+    "angry-goose":                 { "latest": "1.0.0", "url": "https://sillygooseaudio.com/b/angrygoose", "notes": "" },
+    "goose-thumper":               { "latest": "1.0.0", "url": "https://sillygooseaudio.com/b/goosethumper", "notes": "" },
+    "goose-delay":                 { "latest": "1.0.0", "url": "https://sillygooseaudio.com/b/goosedelay", "notes": "" },
+    "honkesizer":                  { "latest": "1.0.0", "url": "https://sillygooseaudio.com/Store", "notes": "" },
+    "goose-detective":             { "latest": "1.0.0", "url": "https://sillygooseaudio.com/Store", "notes": "" },
+    "goose-filth":                 { "latest": "1.0.0", "url": "https://sillygooseaudio.com/Store", "notes": "" },
+    "goose-filthier":              { "latest": "1.0.0", "url": "https://sillygooseaudio.com/Store", "notes": "" }
+  }
+}
