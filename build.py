@@ -22,6 +22,9 @@ CFG = json.loads((ROOT / "config.json").read_text())
 # ---------------------------------------------------------------------------------------------
 PRODUCTS = [
     # originals
+    dict(name="Honkesizer", ver="V1", id="qmUSN", price=40, kind="original", box="honkesizer", new=True,
+         sub="Granular + wavetable goose synth",
+         blurb="A synth built from goose honks: granular and wavetable engines, FM, 12 macros, an arpeggiator with 28 patterns and 169 presets."),
     dict(name="Golden Goose Vocal", ver="V1", id="On2Xj", slug="goldengoosevocal", price=20, kind="original", box="golden-goose-vocal", new=True,
          sub="Vocal chain + auto-tune + voice changer",
          blurb="Drop it on a rough vocal and it sounds like a record: auto-tune, harmonies, polish, reverb. Or turn into somebody else."),
@@ -104,8 +107,6 @@ PRODUCTS = [
     # box art exists, not on Payhip yet
     dict(name="GOOSE PAZ Analyzer", ver="V1", id=None, price=None, kind="soon", box="goose-paz-analyzer",
          sub="Psychoacoustic analyzer", blurb=""),
-    dict(name="Honkesizer", ver="V1", id=None, price=None, kind="soon", box="honkesizer",
-         sub="Granular + wavetable goose synth", blurb=""),
     dict(name="Goose Confusion", ver="VX", id=None, price=None, kind="soon", box="goose-confusion",
          sub="Vocal incomprehensibility engine", blurb=""),
     dict(name="Goose Shaper", ver="V1", id=None, price=None, kind="soon", box="goose-shaper",
