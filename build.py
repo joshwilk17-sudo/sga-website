@@ -105,6 +105,9 @@ PRODUCTS = [
          sub="Dynamic audio attenuator",
          blurb="Make your audio quieter with one beautiful knob. It's a volume knob."),
     # box art exists, not on Payhip yet
+    dict(name="Goose Filth", ver="V1", id=None, price=None, kind="soon", box="goose-filth",
+         sub="Dubstep + drum & bass bass synth",
+         blurb="It only makes filthy basses: reeses, wobbles, growls, neuro and tearout. 69 presets, eight big macros, no manners."),
     dict(name="GOOSE PAZ Analyzer", ver="V1", id=None, price=None, kind="soon", box="goose-paz-analyzer",
          sub="Psychoacoustic analyzer", blurb=""),
     dict(name="Goose Confusion", ver="VX", id=None, price=None, kind="soon", box="goose-confusion",
