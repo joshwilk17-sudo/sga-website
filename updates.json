@@ -10,7 +10,7 @@
     "goose-delay":                 { "latest": "1.0.0", "url": "https://sillygooseaudio.com/b/goosedelay", "notes": "" },
     "honkesizer":                  { "latest": "1.0.1", "url": "https://sillygooseaudio.com/b/qmUSN", "notes": "" },
     "goose-detective":             { "latest": "1.0.0", "url": "https://sillygooseaudio.com/Store", "notes": "" },
-    "goose-filth":                 { "latest": "1.0.0", "url": "https://sillygooseaudio.com/Store", "notes": "" },
+    "goose-filth":                 { "latest": "1.0.0", "url": "https://sillygooseaudio.com/b/goose-filth", "notes": "" },
     "goose-filthier":              { "latest": "1.0.0", "url": "https://sillygooseaudio.com/Store", "notes": "" }
   }
 }
